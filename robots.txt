@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://ssdf-sigma.vercel.app/sitemap.xml
